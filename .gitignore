@@ -1,0 +1,5 @@
+build/
+dist/
+__pycache__/
+*.spec
+空心菜.gif
